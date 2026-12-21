@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tungsiyiuhk.github.io/cantonese-web-corpus/sitemap.xml
